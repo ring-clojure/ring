@@ -22,6 +22,10 @@
   "Reload namespaces of modified files before the request is passed to the
   supplied handler.
 
+  To use a redefined handler on the request that triggers the reload, pass
+  its Var, e.g. (wrap-reload #'app). Passing the function directly captures
+  its current value.
+
   Accepts the following options:
 
   :dirs                   - A list of directories that contain the source files.
